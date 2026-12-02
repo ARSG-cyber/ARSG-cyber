@@ -8,8 +8,7 @@
 
 <br/>
 
-<br/><br/>
-
+<br/>
 <a href="https://github.com/ARSG-cyber">
 <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
@@ -118,10 +117,6 @@ I'm continuously expanding my technical knowledge and working towards becoming a
 - [ ] Build projects that solve real-world problems.
 
 ---
-
-## 📊 GitHub Statistics
-
-## 📊 GitHub Statistics
 
 ---
 
