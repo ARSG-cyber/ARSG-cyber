@@ -8,9 +8,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ARSG-cyber&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-<img src="https://img.shields.io/github/followers/ARSG-cyber?label=Followers&style=flat&color=blue" alt="GitHub Followers" />
-
 <br/><br/>
 
 <a href="https://github.com/ARSG-cyber">
@@ -125,21 +122,6 @@ I'm continuously expanding my technical knowledge and working towards becoming a
 ## 📊 GitHub Statistics
 
 ## 📊 GitHub Statistics
-
-<div align="center">
-
-  <!-- GitHub Stats -->
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ARSG-cyber&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-
-  <!-- Most Used Languages -->
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARSG-cyber&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
-  <br/><br/>
-
-  <!-- GitHub Contribution Streak -->
-  <img width="70%" src="https://streak-stats.demolab.com/?user=ARSG-cyber&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
 
 ---
 
